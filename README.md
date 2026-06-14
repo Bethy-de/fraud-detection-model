@@ -46,7 +46,17 @@ python -m pip install -r requirements.txt
 - `data/raw/creditcard.csv`
 
 3. Run notebooks from the `notebooks/` folder or use supporting scripts from `scripts/`.
+5. Run the preprocessing pipeline to generate cleaned datasets:
 
+```bash
+python scripts/prepare_data.py
+```
+
+6. Run unit tests:
+
+```bash
+pytest
+```
 ## Goals
 
 - Clean and preprocess raw fraud datasets
